@@ -34,7 +34,7 @@ pip install git+https://github.com/KEDRI-AUT/NeuCube-Py.git
 
 ## Getting Started
 
-To start using Neucube Py, you can refer to the [examples](examples/) directory, which contains Jupyter notebooks demonstrating various use cases and applications of the Neucube algorithm.
+To start using Neucube Py, you can refer to the [examples](https://github.com/KEDRI-AUT/NeuCube-Py/blob/master/wrist_movement_demo.ipynb) directory, which contains Jupyter notebooks demonstrating various use cases and applications of the Neucube algorithm.
 
 You can also try out a running example using Google Colab by clicking the button below:
 
