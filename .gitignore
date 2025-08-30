@@ -1,3 +1,11 @@
 # Visual Studio cache files
 .vs/
-.pyc/
+.venv/
+notes.txt
+
+# Python cache and temp files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
