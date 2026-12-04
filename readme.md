@@ -37,6 +37,7 @@ pip install git+https://github.com/KEDRI-AUT/NeuCube-Py.git
 To get started with NeuCube-Py, refer to the [user guide](guide.md). The guide introduces the core components of the library and their configurable parameters. It also provides a step-by-step tutorial on building, training, and evaluating reservoir spiking neural network models.
 
 You can also try out an interactive example using Google Colab by clicking the button below:
+
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1UOHahwu4VDsh-Qq2R2-syObrAatCJygX?usp=sharing)
 
 ## Usage
