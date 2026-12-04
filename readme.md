@@ -70,8 +70,6 @@ state_vec = SpikeCount.sample(out)
 
 Contributions to Neucube Py are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
 
-Before contributing, please read our [contributing guidelines](CONTRIBUTING.md) for more information.
-
 ## License
 
 Neucube Py is licensed under the [GNU AGPLv3](LICENSE.md).
